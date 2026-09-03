@@ -1,0 +1,22 @@
+dataset,planes,Ny,Nx,has_retrace,channel1,channels,scan_size_um,scan_rate_hz
+250205_RedSample2_BO.pickle,4,256,256,False,Height,Height | Amplitude | Phase | ZSensor,5.0,1.0016
+250205_RedSample3_MOBO.pickle,4,256,256,False,Height,Height | Amplitude | Phase | ZSensor,5.0,1.0016
+250206_Red4_MOBO.pickle,4,256,256,False,Height,Height | Amplitude | Phase | ZSensor,5.0,1.0016
+250206_Red5_MOBO.pickle,4,256,256,False,Height,Height | Amplitude | Phase | ZSensor,5.0,1.0016
+250206_RedSample1_BO.pickle,4,256,256,False,Height,Height | Amplitude | Phase | ZSensor,5.0,1.0016
+250206_RedSample2_MOBO.pickle,4,256,256,False,Height,Height | Amplitude | Phase | ZSensor,5.0,1.0016
+250206_RedSample3_MOBO.pickle,4,256,256,False,Height,Height | Amplitude | Phase | ZSensor,5.0,1.0016
+250206_WTV1_MOBO.pickle,4,256,256,False,Height,Height | Amplitude | Phase | ZSensor,5.0,1.0016
+250206_Yellow1_MOBO.pickle,4,256,256,False,Height,Height | Amplitude | Phase | ZSensor,5.0,0.4992
+250313_CaliSample_MOBO1.pickle,4,256,256,False,Height,Height | Amplitude | Phase | ZSensor,20.0,1.0016
+250313_CaliSample_MOBO3.pickle,8,256,256,True,Height,Height | Amplitude | Phase | ZSensor | None | None | None | None,20.0,1.0016
+250314_Droplet1_MOBO.pickle,8,256,256,True,Height,Height | Amplitude | Phase | ZSensor | None | None | None | None,5.0,1.0016
+250314_Droplet2_MOBO.pickle,8,256,256,True,Height,Height | Amplitude | Phase | ZSensor | None | None | None | None,5.0,1.0016
+250314_Droplet3_MOBO.pickle,8,256,256,True,Height,Height | Amplitude | Phase | ZSensor | None | None | None | None,5.0,1.0016
+250314_Droplet4_MOBO.pickle,8,256,256,True,Height,Height | Amplitude | Phase | ZSensor | None | None | None | None,5.0,1.0016
+250314_Droplet5_MOBO.pickle,8,256,256,True,Height,Height | Amplitude | Phase | ZSensor | None | None | None | None,5.0,1.0016
+250315_Cali1_MOBO.pickle,8,256,256,True,Height,Height | Amplitude | Phase | ZSensor | None | None | None | None,20.0,1.0016
+250315_Red1_MOBO.pickle,8,256,256,True,Height,Height | Amplitude | Phase | ZSensor | None | None | None | None,20.0,2.0032
+250315_Red2_MOBO.pickle,8,256,256,True,Height,Height | Amplitude | Phase | ZSensor | None | None | None | None,10.0,1.0016
+250315_Red3_MOBO.pickle,8,256,256,True,Height,Height | Amplitude | Phase | ZSensor | None | None | None | None,10.0,1.0016
+250315_Yellow1_MOBO.pickle,8,256,256,True,Height,Height | Amplitude | Phase | ZSensor | None | None | None | None,10.0,2.0032

@@ -1,0 +1,22 @@
+{
+  "analysis_version": "2.0.0",
+  "model": "(S2, CT, G0, P2)",
+  "shape": [
+    72,
+    96
+  ],
+  "calibration_base_seeds": [
+    91000,
+    92000,
+    93000
+  ],
+  "test_base_seeds": [
+    101000,
+    102000,
+    103000
+  ],
+  "calibration_cases": 54,
+  "test_cases": 54,
+  "calibration_method": "per-level quantile of |error|/raw_sigma on calibration split only",
+  "test_used_for_calibration": false
+}

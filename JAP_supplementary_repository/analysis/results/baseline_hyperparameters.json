@@ -1,0 +1,59 @@
+{
+  "tuning_seed_base": 970700,
+  "tuning_images": 10,
+  "note": "tuned on separately seeded images; no benchmark case used",
+  "chosen": {
+    "tv": {
+      "weight": 0.002
+    },
+    "nlm": {
+      "h_factor": 2.2
+    },
+    "cs": {
+      "lam": 0.032
+    }
+  },
+  "objective": "minimise RMSE inside the failed region subject to clean-region RMSE damage <= 0.01",
+  "swept": {
+    "tv": {
+      "parameter": "weight",
+      "values": [
+        0.002,
+        0.005,
+        0.01,
+        0.02,
+        0.04,
+        0.08,
+        0.15,
+        0.3
+      ]
+    },
+    "nlm": {
+      "parameter": "h_factor",
+      "values": [
+        0.2,
+        0.35,
+        0.5,
+        0.8,
+        1.15,
+        1.6,
+        2.2,
+        3.0
+      ]
+    },
+    "cs": {
+      "parameter": "lam",
+      "values": [
+        0.0005,
+        0.001,
+        0.002,
+        0.004,
+        0.008,
+        0.016,
+        0.032,
+        0.064
+      ]
+    }
+  },
+  "gp": "length scales estimated per image from its own autocorrelation; no tuned hyperparameter"
+}

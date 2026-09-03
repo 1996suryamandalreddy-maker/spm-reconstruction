@@ -1,0 +1,10 @@
+{
+  "run_tag": "full_128x128_r5",
+  "n_cases": 120,
+  "n_models": 12,
+  "n_model_runs": 2880,
+  "bootstrap_draws": 10000,
+  "base_seed": 81000,
+  "result_csv": "results/factorial_ablation_runs_full_128x128_r5.csv",
+  "effect_csv": "results/factorial_ablation_effects_full_128x128_r5.csv"
+}

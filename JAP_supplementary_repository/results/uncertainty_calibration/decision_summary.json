@@ -1,0 +1,33 @@
+{
+  "analysis_version": "2.0.0",
+  "model": "(S2, CT, G0, P2)",
+  "calibration_cases": 54,
+  "heldout_test_cases": 54,
+  "splits_disjoint": true,
+  "test_used_for_calibration": false,
+  "raw_test_coverage_MAE_all": 0.15367275913065845,
+  "calibrated_test_coverage_MAE_all": 0.02667676718964343,
+  "calibrated_test_coverage_MAE_clean": 0.026808704114203302,
+  "calibrated_test_coverage_MAE_corrupt": 0.04067925347222212,
+  "raw_test_coverage_95": {
+    "all": 0.7362343535665294,
+    "corrupt": 0.7223090277777777,
+    "clean": 0.7361955925959995
+  },
+  "calibrated_test_coverage_95": {
+    "all": 0.9191181198559669,
+    "corrupt": 0.9086660879629632,
+    "clean": 0.9191702092586077
+  },
+  "heldout_pixel_error_uncertainty_spearman": 0.5636640587970904,
+  "mean_gap_growth_center_minus_edge_test": 0.5034839807824016,
+  "mean_contraction_center_to_first_return_test": 0.6172851500515584,
+  "calibrated_test_coverage_close_within_0.05": true,
+  "uncertainty_ranks_error_positive_on_test": true,
+  "probabilistic_gaussian_posterior_claim_allowed": false,
+  "allowed_claim": "validation-calibrated empirical intervals evaluated on held-out synthetic cases; raw sigma remains a relative diagnostic",
+  "red3_model": "M08_S2_CT_G0_P2",
+  "red3_failed_line_uncertainty_ratio": 1.239380591434062,
+  "red3_failed_line_test_p": 0.004324380661606572,
+  "red3_uncertainty_disagreement_spearman": 0.12454499272172816
+}

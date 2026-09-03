@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spm-reconstruction-supplement"
+version = "1.0.0"
+description = "Computational supplement for acquisition-aware SPM reconstruction"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scipy>=1.10",
+  "matplotlib>=3.7",
+  "Pillow>=9.5",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab>=4.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["spm_data*", "spm_eval*", "spm_reconstruct*"]
+

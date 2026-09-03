@@ -1,0 +1,3 @@
+model,n_datasets,median_rmse_nm_to_inputs,median_correlation_to_inputs,median_line_jump_log_error_to_inputs,median_quality,interpretation
+M02_S2_C0_G0_P2,11,6.051719300079404,0.9887481453790884,0.18325279404529077,1.0,paired-input diagnostic only; not validation
+M08_S2_CT_G0_P2,11,4.988105605735355,0.9932072750322969,0.35421334019533846,0.8201019742172946,paired-input diagnostic only; not validation

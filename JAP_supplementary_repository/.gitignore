@@ -1,0 +1,22 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+analysis/results/_*.jsonl
+analysis/results/*.log
+analysis/figures/_cache_*
+dist/
+build/
+*.egg-info/
+
+# Raw experimental data are intentionally not versioned.
+data/raw/
+data/restricted/
+*.ibw
+*.pickle
+*.pkl
+

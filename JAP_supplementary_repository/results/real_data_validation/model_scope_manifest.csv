@@ -1,0 +1,7 @@
+model,role,inputs,allowed_claim
+M01_S2_C0_G0_P1,primary P1 control,one pass,held-out opposite-pass consistency
+M07_S2_CT_G0_P1,primary P1 method,one pass,held-out opposite-pass consistency
+M02_S2_C0_G0_P2,primary P2 control,trace + retrace,paired-input diagnostic only
+M08_S2_CT_G0_P2,primary P2 method,trace + retrace,paired-input diagnostic only
+M09/M10,GP/lateral ablation,P1/P2,exploratory; no strong posterior-uncertainty claim
+M19/M20/M25/M26/M27/M28,S6 ablation,P1/P2,exploratory; partial observability limitation

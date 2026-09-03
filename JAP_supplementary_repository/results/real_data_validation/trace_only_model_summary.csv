@@ -1,0 +1,13 @@
+collection,model,n,median_input_output_correlation,median_row_jump_ratio,median_texture_ratio,median_quality_below_0_5_fraction,interpretation
+Richard trace-only AFM,M01_S2_C0_G0_P1,10,0.9571426995859609,0.44162991591322204,0.8448155884312368,0.0,estimator behaviour only; not reconstruction accuracy
+Richard trace-only AFM,M07_S2_CT_G0_P1,10,0.9392062985319047,0.25143941150646176,0.8877567601248515,0.236328125,estimator behaviour only; not reconstruction accuracy
+Richard trace-only AFM,M09_S2_CT_GC_P1,10,0.9383394139225678,0.3468154684076111,0.8473821631754317,0.236328125,estimator behaviour only; not reconstruction accuracy
+Richard trace-only AFM,M19_S6_C0_G0_P1,10,0.9522129483360002,0.4828003200304768,0.8415692121513051,0.0,estimator behaviour only; not reconstruction accuracy
+Richard trace-only AFM,M25_S6_CT_G0_P1,10,0.9386486939862839,0.3073104073999181,0.9207368869440424,0.240234375,estimator behaviour only; not reconstruction accuracy
+Richard trace-only AFM,M27_S6_CT_GC_P1,10,0.9408458505661511,0.3941713512828867,0.845771474369246,0.240234375,estimator behaviour only; not reconstruction accuracy
+corruptSTM trace-only,M01_S2_C0_G0_P1,6,0.9601657139670254,0.3666583788275817,0.6518094222885198,0.0,estimator behaviour only; not reconstruction accuracy
+corruptSTM trace-only,M07_S2_CT_G0_P1,6,0.9496810337000792,0.36072442347654243,0.6486940588369781,0.0145833333333333,estimator behaviour only; not reconstruction accuracy
+corruptSTM trace-only,M09_S2_CT_GC_P1,6,0.9597335359630398,0.3617999585435492,0.6481488195998307,0.0145833333333333,estimator behaviour only; not reconstruction accuracy
+corruptSTM trace-only,M19_S6_C0_G0_P1,6,0.960243322371828,0.36593243046749235,0.6630663636199754,0.0,estimator behaviour only; not reconstruction accuracy
+corruptSTM trace-only,M25_S6_CT_G0_P1,6,0.9512958771665305,0.3723344191807543,0.6598611816481871,0.01166666666666665,estimator behaviour only; not reconstruction accuracy
+corruptSTM trace-only,M27_S6_CT_GC_P1,6,0.959836665330589,0.3629023578292,0.659861670870759,0.01166666666666665,estimator behaviour only; not reconstruction accuracy
