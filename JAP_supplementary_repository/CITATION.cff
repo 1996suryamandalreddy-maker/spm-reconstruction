@@ -3,10 +3,11 @@ message: "Please cite the associated manuscript and the archived software releas
 title: "Physics-Informed Sequential Reconstruction of Scanning Probe Microscopy Images: Computational Supplement"
 type: software
 version: 1.0.0
-date-released: 2026-08-31
 authors:
-  - name: "Manuscript author list to be finalized"
+  - family-names: "Reddy"
+    given-names: "Surya Prakash"
+  - family-names: "Kalinin"
+    given-names: "Sergei V."
 license: MIT
-repository-code: "https://github.com/SergeiVKalinin/spm-reconstruction"
-abstract: "Code, frozen results, figures, and reproducibility records for acquisition-aware Kalman/RTS reconstruction of scanning probe microscopy images."
-
+repository-code: "https://github.com/1996suryamandalreddy-maker/spm-reconstruction"
+abstract: "Code, experimental AFM/STM data, frozen results, figures, and reproducibility records for physics-informed sequential (Kalman/RTS) reconstruction of scanning probe microscopy images with uncertainty diagnostics."

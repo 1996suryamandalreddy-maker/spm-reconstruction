@@ -12,7 +12,7 @@ Maths:
     kalman_forward(...)      - forward Kalman pass, any state dimension
     kalman_backward(...)     - RTS backward smoother
     estimate_ell(...)        - lateral correlation length from autocorrelation
-    gp_smooth_line(...)      - edge-aware bilateral GP smoother along x
+    gp_smooth_line(...)      - legacy name for edge-aware lateral regularizer
 
 Quality scoring:
     build_quality_c0(obs)            - all ones (no classifier)
@@ -202,7 +202,7 @@ def kalman_backward(xf, Pf, xp, Pp, A):
     return xs, Ps, smooth_corr
 
 
-# ── GP smoother ───────────────────────────────────────────────────────────────
+# ── Edge-aware lateral regularizer (legacy function name) ────────────────────
 
 def estimate_ell(obs, quality, Nx):
     """
@@ -259,7 +259,10 @@ def estimate_ell(obs, quality, Nx):
 
 def gp_smooth_line(h, unc, q_px, ell, L, beta=2.5):
     """
-    Edge-aware bilateral GP smoother along x (one line).
+    Edge-aware bilateral lateral regularizer along x (one line).
+
+    This heuristic updates point estimates but is not a Gaussian-process
+    posterior and does not propagate a joint lateral covariance.
 
     Only applied where unc > threshold (called conditionally from _apply_gp).
 

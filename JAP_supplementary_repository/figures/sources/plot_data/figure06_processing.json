@@ -1,0 +1,36 @@
+{
+  "dataset": "250315_Red3_MOBO",
+  "registration": "native stored coordinates; no reversal or shift applied",
+  "normalization": "per-pass 0.1/99.9 percentile clipping",
+  "model": "M07",
+  "parameters": [
+    {
+      "sigma_s": 0.02,
+      "sigma_sk": 0.01,
+      "sigma_meas": 0.05,
+      "alpha_R": 0.95,
+      "theta_c": 0.3,
+      "alpha_c": 30.0,
+      "theta_o": 0.2,
+      "alpha_o": 25.0,
+      "tau_cons": 0.25,
+      "theta_t": 3.5,
+      "alpha_t": 4.0,
+      "burn_in": 25
+    },
+    {
+      "sigma_s": 0.02,
+      "sigma_sk": 0.01,
+      "sigma_meas": 0.05,
+      "alpha_R": 0.95,
+      "theta_c": 0.3,
+      "alpha_c": 30.0,
+      "theta_o": 0.2,
+      "alpha_o": 25.0,
+      "tau_cons": 0.25,
+      "theta_t": 3.5,
+      "alpha_t": 4.0,
+      "burn_in": 25
+    }
+  ]
+}

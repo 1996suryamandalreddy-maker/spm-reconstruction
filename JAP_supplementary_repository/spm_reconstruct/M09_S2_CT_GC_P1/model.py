@@ -1,9 +1,9 @@
 """
 M09 — (S2, CT, GC, P1)
 -----------------------
-2D state, threshold classifier, conditional GP, single-pass.
+2D state, threshold classifier, edge-aware lateral regularization, single-pass.
 
-Adds the edge-aware bilateral GP smoother to M07. The GP provides
+Adds the edge-aware bilateral lateral regularizer to M07. The operation provides
 lateral information flow — clean pixels help reconstruct uncertain
 (crash-damaged) neighbours within the same line. Applied conditionally:
 only pixels where forward uncertainty exceeds gp_unc_thresh * sigma_meas
@@ -16,7 +16,7 @@ gp_unc_thresh  — GP activation threshold × sigma_meas (TUNING)
 
 Controlled comparisons
 ----------------------
-M07 vs M09: isolates GP value (G0 → GC) on 2D CT single-pass.
+M07 vs M09: compares the implemented lateral workflow (G0 → GC) on 2D CT single-pass.
 M09 vs M10: isolates dual-pass value under 2D CT GC.
 M09 vs M27: isolates state value (S2 → S6) under CT GC P1.
 """

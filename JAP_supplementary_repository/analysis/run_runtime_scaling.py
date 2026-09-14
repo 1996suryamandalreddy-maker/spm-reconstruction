@@ -7,7 +7,7 @@ measured basis.
 Deterministic: every scan is generated from a fixed seed, and the reported
 statistic is the median of REPEATS timed reconstructions per image size.
 
-Writes analysis/results/runtime_scaling.csv and prints a summary including a
+Writes results/runtime_scaling.csv and prints a summary including a
 log-log slope fit of runtime against pixel count.
 """
 from __future__ import annotations
@@ -18,6 +18,7 @@ import sys
 import time
 from pathlib import Path
 
+import _compat  # noqa: F401  (SciPy shim when SciPy is absent)
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,7 +32,7 @@ SEED = 20260901
 REPEATS = 5
 SIZES = (48, 64, 96, 128, 181, 256)
 MODEL_ID = "(S2, CT, G0, P1)"
-OUT = ROOT / "analysis" / "results" / "runtime_scaling.csv"
+OUT = ROOT / "results" / "runtime_scaling.csv"
 
 
 def main() -> None:

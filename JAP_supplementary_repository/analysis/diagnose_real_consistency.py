@@ -38,7 +38,7 @@ holding everything else fixed, changing only which reference the reconstruction
 is compared against flips the verdict.  That conclusion is a property of the
 metric, not of the preprocessing.
 
-Writes ``results/real_consistency_diagnosis.csv`` and prints a summary.
+Writes ``results/real_data_validation/real_consistency_diagnosis.csv`` and prints a summary.
 Resumable: re-invoke until it reports 11 of 11.
 """
 
@@ -59,14 +59,14 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(HERE))
 
 import _compat  # noqa: E402,F401
-from make_paper_figures_3_4 import _AcquisitionUnpickler  # noqa: E402
+from afm_pickle import AcquisitionUnpickler as _AcquisitionUnpickler  # noqa: E402
 from spm_reconstruct import get_model  # noqa: E402
 
-RAW_DIR = ROOT / "SPM" / "Richard cleaned data" / "Richard raw data"
+RAW_DIR = ROOT / "data" / "afm_richard" / "raw"
 AUDIT = ROOT / "results" / "real_data_validation" / "orientation_registration_audit.csv"
 DIRECTIONAL = ROOT / "results" / "real_data_validation" / "paired_directional_metrics.csv"
-OUT = HERE / "results"
-OUT.mkdir(exist_ok=True)
+OUT = ROOT / "results" / "real_data_validation"
+OUT.mkdir(parents=True, exist_ok=True)
 PARTIAL = OUT / "_consistency_rows.jsonl"
 
 MODELS = {"M01_S2_C0_G0_P1": "control (no confidence model)",

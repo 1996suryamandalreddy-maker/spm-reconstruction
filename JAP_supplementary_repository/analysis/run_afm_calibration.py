@@ -1,6 +1,6 @@
 """Calibration-grating metrology across every stored reconstruction.
 
-Writes ``results/afm_calibration_metrology.csv``: the raw trace, the raw
+Writes ``results/afm_calibration/afm_calibration_metrology.csv``: the raw trace, the raw
 retrace where one exists, and each stored Kalman reconstruction, measured
 against the 5 µm / 100 nm reference standard.
 
@@ -18,6 +18,7 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent))
 
@@ -25,8 +26,8 @@ import _compat  # noqa: E402,F401
 import afm_calibration as C  # noqa: E402
 from baselines import BASELINES, LABELS  # noqa: E402
 
-OUT = HERE / "results"
-OUT.mkdir(exist_ok=True)
+OUT = ROOT / "results" / "afm_calibration"
+OUT.mkdir(parents=True, exist_ok=True)
 
 TUNING_SIGMA = 0.020 / np.sqrt(2.0)
 

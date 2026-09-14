@@ -1,6 +1,6 @@
 """Lattice-fidelity metrics for the real STM images.
 
-``SPM/kalman_results/REPORT.md`` says of the six corruptSTM acquisitions:
+``data/stm_corrupt/kalman_results/REPORT.md`` says of the six corruptSTM acquisitions:
 
     "No clean ground truth or paired retrace is available, so RMSE, SSIM, and
     reconstruction accuracy cannot be measured."
@@ -32,7 +32,7 @@ Metrics per image and method
 ``hf_noise``         mean amplitude above 0.7 of Nyquist, away from the peaks
 ``row_jump_p95``     the real-space proxy from REPORT.md, for continuity
 
-Scan sizes come from ``real images/corruptSTM/readme_corruptSTM.txt``.
+Scan sizes come from ``data/stm_corrupt/raw/readme_corruptSTM.txt``.
 """
 
 from __future__ import annotations
@@ -42,8 +42,8 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-IMAGE_DIR = ROOT / "real images" / "corruptSTM"
-RESULT_DIR = ROOT / "SPM" / "kalman_results"
+IMAGE_DIR = ROOT / "data" / "stm_corrupt" / "raw"
+RESULT_DIR = ROOT / "data" / "stm_corrupt" / "kalman_results"
 
 # Field of view in nm, from readme_corruptSTM.txt.
 SCAN_NM = {

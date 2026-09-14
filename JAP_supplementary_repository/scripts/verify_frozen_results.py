@@ -22,12 +22,12 @@ def close(value: float, expected: float, tolerance: float = 1e-6) -> None:
 
 
 def main() -> None:
-    audit = read_json("results/factorial_ablation_audit_full_128x128_r5.json")
+    audit = read_json("results/factorial_ablation/factorial_ablation_audit_full_128x128_r5.json")
     assert audit["n_cases"] == 120
     assert audit["n_models"] == 12
     assert audit["n_model_runs"] == 2880
 
-    runs = read_csv("results/factorial_ablation_runs_full_128x128_r5.csv")
+    runs = read_csv("results/factorial_ablation/factorial_ablation_runs_full_128x128_r5.csv")
     assert len(runs) == 2880
 
     uncertainty = read_json("results/uncertainty_calibration/decision_summary.json")
@@ -38,7 +38,7 @@ def main() -> None:
     close(float(uncertainty["calibrated_test_coverage_95"]["all"]), 0.9191181198559669)
     assert float(uncertainty["heldout_pixel_error_uncertainty_spearman"]) > 0.5
 
-    effects = read_csv("analysis/results/factorial_effect_sizes.csv")
+    effects = read_csv("results/factorial_ablation/factorial_effect_sizes.csv")
     overall_rmse = {
         row["effect"]: float(row["mean"])
         for row in effects
@@ -51,11 +51,11 @@ def main() -> None:
     close(overall_rmse["smoother"], 6.610187345865373)
 
     required = [
-        "analysis/results/baseline_comparison.csv",
-        "analysis/results/baseline_hyperparameters.json",
-        "analysis/results/stm_lattice_metrics.csv",
-        "analysis/results/afm_calibration_metrology.csv",
-        "analysis/results/real_consistency_diagnosis.csv",
+        "results/baselines/baseline_comparison.csv",
+        "results/baselines/baseline_hyperparameters.json",
+        "results/stm_lattice/stm_lattice_metrics.csv",
+        "results/afm_calibration/afm_calibration_metrology.csv",
+        "results/real_data_validation/real_consistency_diagnosis.csv",
         "results/real_data_validation/decision_summary.json",
     ]
     for relative in required:

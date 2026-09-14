@@ -1,3 +1,4 @@
+# environments and caches
 .venv/
 venv/
 __pycache__/
@@ -6,17 +7,21 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 Thumbs.db
-analysis/results/_*.jsonl
-analysis/results/*.log
-analysis/figures/_cache_*
 dist/
 build/
 *.egg-info/
 
+# resumable-run checkpoints and logs of long analyses (the final tables are versioned)
+results/**/_*.jsonl
+results/**/*.log
+
+# written by the figure notebooks on run; the shipped figures are in
+# figures/manuscript, figures/supplementary and figures/sources
+figures/notebook_output/
+
 # Raw experimental data are intentionally not versioned.
-data/raw/
-data/restricted/
+data/**/raw/
+data/**/restricted/
 *.ibw
 *.pickle
 *.pkl
-

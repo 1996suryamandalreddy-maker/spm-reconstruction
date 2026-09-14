@@ -1,7 +1,7 @@
 """
 M26 — (S6, CT, G0, P2)
 -----------------------
-6D geometric state, threshold classifier, no GP, dual-pass.
+6D geometric state, threshold classifier, no lateral regularization, dual-pass.
 
 M25 extended to dual-pass. Quality-weighted fusion with
 independent CT classification of each scan direction.
@@ -10,7 +10,7 @@ Controlled comparisons
 ----------------------
 M25 vs M26: isolates dual-pass value on S6 CT without GP.
 M08 vs M26: isolates state value (S2 → S6) on dual-pass CT.
-M26 vs M28: isolates GP value (G0 → GC) on S6 dual-pass CT.
+M26 vs M28: compares the implemented lateral workflow (G0 → GC) on S6 dual-pass CT.
 """
 
 import time

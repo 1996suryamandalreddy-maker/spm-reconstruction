@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "spm-reconstruction-supplement"
 version = "1.0.0"
-description = "Computational supplement for acquisition-aware SPM reconstruction"
+description = "Computational supplement: physics-informed sequential (Kalman/RTS) reconstruction of SPM images with uncertainty diagnostics"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {file = "LICENSE"}
@@ -19,8 +19,8 @@ dependencies = [
 
 [project.optional-dependencies]
 notebooks = ["jupyterlab>=4.0"]
+pptx = ["python-pptx>=0.6.23", "lxml>=4.9"]
 
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["spm_data*", "spm_eval*", "spm_reconstruct*"]
-

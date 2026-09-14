@@ -1,9 +1,9 @@
 """
 M20 — (S6, C0, G0, P2)
 -----------------------
-6D geometric state, no classifier, no GP, dual-pass.
+6D geometric state, no classifier, no lateral regularization, dual-pass.
 
-M19 with dual-pass. Simple information-weighted fusion
+M19 with dual-pass. Simple equal-weight averaging
 (equal weights under C0) before the 6D RTS smoother.
 
 Controlled comparisons

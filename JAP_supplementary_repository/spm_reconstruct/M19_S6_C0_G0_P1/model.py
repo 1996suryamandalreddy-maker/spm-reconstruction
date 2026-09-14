@@ -1,7 +1,7 @@
 """
 M19 — (S6, C0, G0, P1)
 -----------------------
-6D geometric state, no classifier, no GP, single-pass.
+6D geometric state, no classifier, no lateral regularization, single-pass.
 
 Upgrades the state from 2D [h, d] to 6D [s, sx, sk, sxx, sxk, skk].
 No classifier — all pixels trusted equally. No GP coupling.

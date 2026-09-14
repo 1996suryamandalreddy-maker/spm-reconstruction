@@ -1,11 +1,11 @@
 """
 M08 — (S2, CT, G0, P2)
 -----------------------
-2D state, threshold classifier, no GP, dual-pass.
+2D state, threshold classifier, no lateral regularization, dual-pass.
 
 M07 extended to dual-pass acquisition. The CT classifier runs
 independently on each scan direction, then quality-weighted
-information fusion combines the two observations before the
+quality-weighted averaging combines the two observations before the
 RTS smoother. A crashed forward line with a clean backward line
 is correctly handled: the backward observation dominates.
 
@@ -17,7 +17,7 @@ drift_interline  — inter-scan lateral offset (PHYSICAL, default 0.30)
 Controlled comparisons
 ----------------------
 M07 vs M08: isolates dual-pass value under CT classifier.
-M08 vs M10: isolates GP value (G0 → GC) on dual-pass CT model.
+M08 vs M10: compares the implemented lateral workflow (G0 → GC) on a dual-pass CT model.
 M08 vs M28: isolates state value (S2 → S6) on dual-pass CT model.
 """
 
@@ -48,14 +48,14 @@ class M08(SPMReconstructor):
         q_fwd = build_quality_ct(fwd, p)
         q_bwd = build_quality_ct(bwd, p)
 
-        # Stage 2: information-weighted fusion
+        # Stage 2: approximate quality-weighted average
         # Higher quality scan gets more weight at each pixel
         w_fwd = q_fwd / (q_fwd + q_bwd + 1e-8)
         w_bwd = 1.0 - w_fwd
         fused   = w_fwd * fwd + w_bwd * bwd
         quality = np.maximum(q_fwd, q_bwd)   # best quality at each pixel
 
-        # Effective noise after fusion (weighted harmonic mean)
+        # Implemented variance approximation; exact only at equal pass quality
         R_base  = np.array([[p['sigma_meas']**2]])
         R_fused = np.array([[p['sigma_meas']**2 / 2.0]])
 

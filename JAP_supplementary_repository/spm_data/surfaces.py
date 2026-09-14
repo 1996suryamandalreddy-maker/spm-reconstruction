@@ -61,7 +61,7 @@ def step_terrace(Ny, Nx, rng, n_steps=5, step_height=0.15):
     Atomically flat terraces separated by sharp steps.
     Models crystalline surfaces: Si, graphene, MoS2, HOPG.
 
-    Step edges are the hardest test for edge preservation in the GP smoother
+    Step edges are the hardest test for the edge-aware lateral regularizer
     — a genuine discontinuity of ~step_height over 1-2 pixels.
 
     Parameters

@@ -1,17 +1,16 @@
 """
 M10 — (S2, CT, GC, P2)
 -----------------------
-2D state, threshold classifier, conditional GP, dual-pass.
+2D state, threshold classifier, edge-aware lateral regularization, dual-pass.
 
 Combines M09 (2D + CT + GC) with dual-pass acquisition.
-The GP smoother benefits from dual-pass because the quality map
-is derived from two independent observations, making it more
-reliable at identifying which pixels are genuinely uncertain.
+The lateral regularizer uses the quality map derived from the two passes.
+It is a heuristic point-estimate update, not a Gaussian-process posterior.
 
 Controlled comparisons
 ----------------------
 M09 vs M10: isolates dual-pass value under 2D CT GC.
-M08 vs M10: isolates GP value (G0 → GC) on dual-pass CT model.
+M08 vs M10: compares the implemented lateral workflow (G0 → GC) on a dual-pass CT model.
 M10 vs M28: isolates state value (S2 → S6) on full dual-pass model.
 """
 
@@ -44,7 +43,7 @@ class M10(SPMReconstructor):
         q_fwd = build_quality_ct(fwd, p)
         q_bwd = build_quality_ct(bwd, p)
 
-        # Stage 2: information-weighted fusion
+        # Stage 2: approximate quality-weighted average
         w_fwd   = q_fwd / (q_fwd + q_bwd + 1e-8)
         fused   = w_fwd * fwd + (1.0 - w_fwd) * bwd
         quality = np.maximum(q_fwd, q_bwd)

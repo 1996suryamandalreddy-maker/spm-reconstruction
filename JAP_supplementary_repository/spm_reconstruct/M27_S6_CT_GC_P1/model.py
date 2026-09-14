@@ -5,7 +5,7 @@ Most complete single-pass reconstruction model.
 
 State      : S6  6D geometric [s, sx, sk, sxx, sxk, skk]
 Classifier : CT  soft sigmoid threshold (crash + oscillation + consistency + tip)
-GP         : GC  conditional edge-aware GP smoother along x
+Lateral    : GC  conditional edge-aware regularizer along x
 Pass       : P1  single pass (forward scan only)
 
 Pipeline

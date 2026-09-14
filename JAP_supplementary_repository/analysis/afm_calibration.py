@@ -34,8 +34,8 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW_DIR = ROOT / "SPM" / "Richard cleaned data" / "Richard raw data"
-RESULT_DIR = ROOT / "SPM" / "Richard cleaned data" / "Ricahrd_kalman_results"
+RAW_DIR = ROOT / "data" / "afm_richard" / "raw"
+RESULT_DIR = ROOT / "data" / "afm_richard" / "kalman_results"
 
 CALIBRATION = ["250313_CaliSample_MOBO1", "250313_CaliSample_MOBO3",
                "250315_Cali1_MOBO"]
@@ -47,7 +47,7 @@ P2_MODELS = ["M02_S2_C0_G0_P2", "M08_S2_CT_G0_P2", "M10_S2_CT_GC_P2",
 
 
 def load_raw(dataset):
-    from make_paper_figures_3_4 import _AcquisitionUnpickler
+    from afm_pickle import AcquisitionUnpickler as _AcquisitionUnpickler
     with (RAW_DIR / f"{dataset}.pickle").open("rb") as stream:
         payload = _AcquisitionUnpickler(stream).load()
     topo = np.asarray(payload["topo"].data, dtype=np.float64)

@@ -1,10 +1,10 @@
 """
 M02 — (S2, C0, G0, P2)
 -----------------------
-2D state, no classifier, no GP, dual-pass.
+2D state, no classifier, no lateral regularization, dual-pass.
 
 Identical to M01 except it uses both the forward and backward scans.
-The two scans are fused with information-weighted averaging before
+The two scans are combined by equal-weight averaging before
 the RTS smoother runs. No quality weighting — both scans trusted equally.
 
 New parameters vs M01
@@ -14,7 +14,7 @@ drift_interline : float — sub-pixel lateral offset between scans (PHYSICAL, de
 
 What dual-pass adds
 -------------------
-- Noise reduced by ~sqrt(2) on clean pixels (two independent observations)
+- Noise standard deviation reduced by sqrt(2) only for independent, equal-variance errors
 - PID lag partially corrected from the forward-backward difference signal
 - Crashed lines: if crash appears in both scans, no gain; if only one,
   the other provides a clean observation for that line
@@ -22,7 +22,7 @@ What dual-pass adds
 Controlled comparison
 ---------------------
 M01 vs M02: isolates the value of dual-pass acquisition at minimum complexity.
-Any performance difference is purely from having two scan directions.
+The comparison also includes the implemented PID-lag correction and variance approximation.
 """
 
 import time
@@ -55,7 +55,7 @@ class M02(SPMReconstructor):
         # ── Step 2: apply PID correction to forward scan ──────────────────────
         fwd_corr = self._pid_correct(fwd, pid_lag, p['pid_corr_weight'])
 
-        # ── Step 3: information-weighted fusion ───────────────────────────────
+        # ── Step 3: equal-weight average with equal-noise variance model ──────
         # C0: no classifier — equal weights, so simple average
         R_base = np.array([[p['sigma_meas']**2]])
         fused  = 0.5 * fwd_corr + 0.5 * bwd

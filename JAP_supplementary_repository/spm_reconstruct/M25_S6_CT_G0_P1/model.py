@@ -1,7 +1,7 @@
 """
 M25 — (S6, CT, G0, P1)
 -----------------------
-6D geometric state, threshold classifier, no GP, single-pass.
+6D geometric state, threshold classifier, no lateral regularization, single-pass.
 
 Combines the S6 geometric state with the CT classifier.
 No GP coupling. Bridge model between M19 (no classifier)
@@ -11,7 +11,7 @@ Controlled comparisons
 ----------------------
 M19 vs M25: isolates classifier value (C0 → CT) on S6 single-pass.
 M07 vs M25: isolates state value (S2 → S6) under CT single-pass.
-M25 vs M27: isolates GP value (G0 → GC) on S6 CT single-pass.
+M25 vs M27: compares the implemented lateral workflow (G0 → GC) on S6 CT single-pass.
 M25 vs M26: isolates dual-pass value on S6 CT without GP.
 """
 

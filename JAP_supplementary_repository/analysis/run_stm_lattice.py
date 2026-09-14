@@ -1,7 +1,7 @@
 """Lattice-fidelity comparison on the six real corruptSTM acquisitions.
 
 Evaluates the raw image, the six single-pass Kalman reconstructions already
-stored in ``SPM/kalman_results/`` and the four classical baselines, using the
+stored in ``data/stm_corrupt/kalman_results/`` and the four classical baselines, using the
 Fourier-space criteria in :mod:`stm_lattice`.
 
 Baseline settings are the synthetic-benchmark ones rescaled to each image's own
@@ -12,7 +12,7 @@ Non-local means takes the estimated noise directly; the GP reads its length
 scales off the image, as it does everywhere else.  No baseline is tuned on
 these images.
 
-Writes ``results/stm_lattice_metrics.csv``.  Resumable.
+Writes ``results/stm_lattice/stm_lattice_metrics.csv``.  Resumable.
 """
 
 from __future__ import annotations
@@ -27,14 +27,15 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent))
 
 import stm_lattice as L  # noqa: E402
 from baselines import BASELINES, LABELS  # noqa: E402
 
-OUT = HERE / "results"
-OUT.mkdir(exist_ok=True)
+OUT = ROOT / "results" / "stm_lattice"
+OUT.mkdir(parents=True, exist_ok=True)
 PARTIAL = OUT / "_stm_rows.jsonl"
 
 # Noise level of the fused synthetic images the baselines were tuned on:

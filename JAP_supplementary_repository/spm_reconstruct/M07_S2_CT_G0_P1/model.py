@@ -1,7 +1,7 @@
 """
 M07 — (S2, CT, G0, P1)
 -----------------------
-2D state, threshold classifier, no GP, single-pass.
+2D state, threshold classifier, no lateral regularization, single-pass.
 
 Adds the CT classifier to M01. The classifier computes per-line
 quality scores from crash deviation, oscillation std, cross-line

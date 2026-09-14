@@ -7,6 +7,11 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+# analysis/_compat.py registers pure-NumPy stand-ins for the three SciPy
+# helpers the package uses. It is a no-op when SciPy is installed, and it lets
+# the smoke test run on a minimal environment.
+sys.path.insert(0, str(ROOT / "analysis"))
+import _compat  # noqa: E402,F401
 
 from spm_data.generator import make_scan
 from spm_reconstruct import get_model

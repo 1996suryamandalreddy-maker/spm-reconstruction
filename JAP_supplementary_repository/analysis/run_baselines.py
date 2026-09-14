@@ -1,7 +1,7 @@
 """Run the classical baselines over the notebook-07 synthetic crash benchmark.
 
-Produces ``results/baseline_comparison.csv`` (one row per case x method x mode)
-and ``results/baseline_hyperparameters.json``.
+Produces ``results/baselines/baseline_comparison.csv`` (one row per case x method x mode)
+and ``results/baselines/baseline_hyperparameters.json``.
 
 Design notes
 ------------
@@ -36,8 +36,9 @@ from baselines import BASELINES, LABELS, REFS
 from spm_eval.metrics import psd_rmse, rmse, ssim
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE / "results"
-OUT.mkdir(exist_ok=True)
+ROOT = HERE.parent
+OUT = ROOT / "results" / "baselines"
+OUT.mkdir(parents=True, exist_ok=True)
 
 TUNE_SEED_BASE = cb.BASE_SEED + 900_000
 

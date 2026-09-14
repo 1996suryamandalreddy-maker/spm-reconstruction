@@ -7,7 +7,7 @@ its own case set.  The Gaussian process is the one classical baseline that also
 returns a posterior, so this script measures both on the *same* 60 crash
 benchmark images, at four nominal levels, split by region.
 
-Writes ``results/uncertainty_comparison.csv``.  Resumable: re-invoke until it
+Writes ``results/baselines/uncertainty_comparison.csv``.  Resumable: re-invoke until it
 reports 60 of 60.
 """
 
@@ -29,8 +29,9 @@ from baselines.gpr import gp_reconstruct
 from spm_reconstruct import get_model
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE / "results"
-OUT.mkdir(exist_ok=True)
+ROOT = HERE.parent
+OUT = ROOT / "results" / "baselines"
+OUT.mkdir(parents=True, exist_ok=True)
 PARTIAL = OUT / "_uncertainty_rows.jsonl"
 
 MODEL_ID = "(S2, CT, GC, P2)"          # the model the crash benchmark reports

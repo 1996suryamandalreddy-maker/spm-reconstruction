@@ -1,7 +1,7 @@
 """
 M28 — (S6, CT, GC, P2)
 -----------------------
-6D geometric state, threshold classifier, conditional GP, dual-pass.
+6D geometric state, threshold classifier, edge-aware lateral regularization, dual-pass.
 
 The most complete dual-pass model. M27 extended to dual-pass:
 quality-weighted fusion of two scans, then the full M27 pipeline
@@ -13,7 +13,7 @@ This is the current dual-pass notebook algorithm.
 Controlled comparisons
 ----------------------
 M27 vs M28: isolates dual-pass value on the most complete model.
-M26 vs M28: isolates GP value (G0 → GC) on S6 dual-pass CT.
+M26 vs M28: compares the implemented lateral workflow (G0 → GC) on S6 dual-pass CT.
 M10 vs M28: isolates state value (S2 → S6) on full dual-pass model.
 """
 
