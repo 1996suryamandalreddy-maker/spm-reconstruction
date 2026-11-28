@@ -1,0 +1,5 @@
+nominal,gaussian_multiplier,calibrated_multiplier,n_calibration_pixels,model
+0.5,0.6744897501960817,0.3895632665643569,373248,M07 with self-referenced settings (Sec. S16)
+0.8,1.2815515655446004,0.8596098121249778,373248,M07 with self-referenced settings (Sec. S16)
+0.9,1.6448536269514722,1.1608794669844387,373248,M07 with self-referenced settings (Sec. S16)
+0.95,1.959963984540054,1.400397520832919,373248,M07 with self-referenced settings (Sec. S16)

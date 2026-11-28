@@ -5,8 +5,9 @@ Sequential Reconstruction of Scanning Probe Microscopy Images with Uncertainty
 Diagnostics"** (prepared for *Journal of Applied Physics*).
 
 The repository contains the reconstruction implementation and all twelve model
-variants, deterministic synthetic benchmarks, experimental AFM and STM
-measurements with stored reconstructions, frozen result tables, and figure
+variants, deterministic synthetic benchmarks, stored reconstructions of the
+experimental AFM and STM measurements (the raw measurements are available on
+request; see `docs/DATA_AVAILABILITY.md`), frozen result tables, and figure
 sources. The supported numerical claims can be checked or recomputed at the
 levels documented below; some submitted layouts are archived images rather than
 fully regenerable artwork.
