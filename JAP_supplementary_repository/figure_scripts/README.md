@@ -23,8 +23,7 @@ helper that writes the PDF and a 600 dpi PNG side by side) and
 | `figure_05_baseline_panels.py` | 5 (panels) | panel drawers imported by the builder; standalone run writes `figure_05_external_baselines.{pdf,png}` |
 | `build_figures_04_to_08.py` | 4–8 and S7 | `figure_04…08.pdf`, `figure_S7.pdf`, every `components/*.png`, `plot_data/*`, `assembly.json`, `source_hashes.json` |
 
-Figure 1 is a schematic with no generator; its editable source is
-`figures/editable/figure_01_editable.pptx`.
+Figure 1 is a hand-drawn schematic with no generator.
 
 ## `supplementary/`
 
@@ -36,7 +35,6 @@ Figure 1 is a schematic with no generator; its editable source is
 | `figure_S5_paired_pass_workflow.py` | S5 | `figure_S5.{pdf,png}` |
 | `figure_S6_stm_diagnostic.py` | S6 | `figure_S6.{pdf,png}` |
 | `figure_S7_calibration_panels.py` | S7 (panels) | panel drawers imported by `manuscript/build_figures_04_to_08.py`, which composes S7 |
-| `figure_S8_coupled_twins.py` | S8 | `figure_S8.{pdf,png}` |
 
 Figure S2 has no archived drawing script; its values are the RTS-stage means of
 `results/factorial_ablation/`.

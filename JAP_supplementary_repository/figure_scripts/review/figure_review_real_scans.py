@@ -39,7 +39,7 @@ def main():
     inj["ratio"] = inj.band_rmse_vs_retrace_nm / inj.floor_trace_vs_retrace_nm
     keys = [m[0] for m in M]
     fig, axes = plt.subplots(2, 2, figsize=(7.09, 5.0))
-    plt.subplots_adjust(left=0.11, right=0.98, top=0.94, bottom=0.17, wspace=0.32, hspace=0.62)
+    plt.subplots_adjust(left=0.13, right=0.98, top=0.94, bottom=0.17, wspace=0.36, hspace=0.62)
     axes = axes.ravel()
 
     ax = axes[0]; S.style_axis(ax)
@@ -68,8 +68,15 @@ def main():
     ax.set_ylabel("nm"); ax.set_title("clean grating scans: edge RMS shift (bars), |Δ step| (–)", fontsize=7.0)
     h, l = axes[0].get_legend_handles_labels()
     fig.legend(h, l, ncol=4, frameon=False, loc="lower center", fontsize=6.4)
+    # Panel letters: placed left of each panel's y-axis label (not at a fixed axes offset, which put
+    # "a" and "c" on top of the longer log-axis labels), level with the panel titles.
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+    inv = fig.transFigure.inverted()
     for ax, letter in zip(axes, "abcd"):
-        ax.text(-0.19, 1.07, letter, transform=ax.transAxes, weight="bold", fontsize=10.5, color=S.INK)
+        x0 = inv.transform(ax.get_tightbbox(renderer).p0)[0]
+        y1 = inv.transform(ax.title.get_window_extent(renderer).p1)[1]
+        fig.text(x0 - 0.004, y1, letter, ha="right", va="top", weight="bold", fontsize=10.5, color=S.INK)
     return S.save(fig, ROOT / "figures" / "sources" / "review" / "figure_review_real_scans")
 
 

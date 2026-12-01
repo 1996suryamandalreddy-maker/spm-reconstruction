@@ -15,8 +15,7 @@ what each left behind.
    native charts for every quantitative panel.
 2. **5–6 Sep 2026, scientific editorial revision.** Figure 1 replaced by the
    three-panel acquisition / correction-strategies / acquisition-aware-inference
-   schematic (editable source
-   `figures/editable/figure_01_editable.pptx`); an
+   schematic (hand-drawn; its PowerPoint source is not shipped); an
    interim draft moved the radar to Figure 5.
 3. **8 Sep 2026, citation and figure review.** Figure 2 regenerated from
    `notebooks/F02_estimator_anatomy.ipynb` with equation labels (12–17) and

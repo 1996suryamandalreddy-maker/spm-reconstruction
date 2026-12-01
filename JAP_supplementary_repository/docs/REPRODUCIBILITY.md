@@ -88,7 +88,6 @@ python analysis/run_runtime_scaling.py
 python figure_scripts/supplementary/figure_S1_quality_weighting.py  # Fig. S1
 python figure_scripts/supplementary/figure_S3_coverage_by_case_set.py# Fig. S3
 python figure_scripts/supplementary/figure_S4_consistency_designs.py# Fig. S4
-python figure_scripts/supplementary/figure_S8_coupled_twins.py      # repository-only prospective diagram
 
 # experimental (read data/)
 python analysis/run_stm_lattice.py                   # Fig. 7 metrics

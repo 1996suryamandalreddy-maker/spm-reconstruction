@@ -24,10 +24,9 @@ JAP_supplementary_repository/
 ├── notebooks/                07-10 produced four results/ archives; F02-F07 verify and redraw
 │                             Figures 2-7; 11-12 kept per Supplementary S14 (README inside)
 ├── figures/                  (README inside)
-│   ├── manuscript/           Figures 1-8 exactly as submitted
-│   ├── supplementary/        Submitted Figures S1-S7 plus a repository-only prospective diagram
-│   ├── sources/              what figure_scripts/ writes: vector PDFs, components/, plot_data/
-│   ├── editable/             the two PowerPoint files
+│   ├── manuscript/           Figures 1-8 exactly as in the revised manuscript
+│   ├── supplementary/        Figures S1-S11 exactly as in the revised Supplementary Material
+│   ├── sources/              what figure_scripts/ writes: vector PDFs, components/, plot_data/, review/
 │   └── inputs/               frozen inputs the figure scripts read
 ├── scripts/                  smoke test, verification and deck-building utilities
 └── .github/workflows/ci.yml  smoke test + frozen-result + manifest check on every push

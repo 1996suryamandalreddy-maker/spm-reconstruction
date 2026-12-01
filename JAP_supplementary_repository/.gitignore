@@ -25,3 +25,7 @@ data/**/restricted/
 *.ibw
 *.pickle
 *.pkl
+
+# editable PowerPoint decks are built on demand (scripts/build_editable_pptx.py,
+# figure_scripts/review/build_figure5_editable_pptx.py) and are not shipped
+figures/editable/

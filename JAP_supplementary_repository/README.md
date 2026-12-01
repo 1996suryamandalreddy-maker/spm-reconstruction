@@ -47,11 +47,11 @@ described below.
 | `data/` | **experimental measurements**: 21 AFM acquisitions and 6 STM images with stored per-model reconstructions (`data/README.md`) |
 | `results/` | frozen tables, one folder per experiment: synthetic crash cases, factorial ablation, uncertainty calibration, baselines, STM lattice, AFM calibration, real-data validation |
 | `analysis/` | computation only: the scripts that produce every table in `results/`, the classical baselines (TV, NLM, CS, GP) and the STM/AFM metric libraries |
-| `figure_scripts/` | drawing only: `manuscript/` (Figures 2–8), `supplementary/` (submitted S1–S7 plus an archived prospective diagram), shared style and the frozen Figure 2 case |
+| `figure_scripts/` | drawing only: `manuscript/` (Figures 2–8), `supplementary/` (S1, S3–S7), `review/` (revised Fig. 5 and Figs. S9–S11), shared style and the frozen Figure 2 case |
 | `notebooks/` | `07`–`10` produced four of the seven `results/` archives and are their only source; `F02`–`F07` rebuild one figure each from the model code and assert it still matches the archive (`notebooks/README.md`) |
-| `figures/manuscript/`, `figures/supplementary/` | archived figure assets; the prospective S8 diagram is repository-only and not in the submitted supplement |
+| `figures/manuscript/`, `figures/supplementary/` | the figures exactly as stored in the revised manuscript (1–8) and Supplementary Material (S1–S11) |
 | `figures/sources/` | what the figure scripts write: a vector PDF per figure, the individual panels, the plotted numbers and provenance records |
-| `figures/editable/`, `figures/inputs/` | the two PowerPoint files; the two frozen inputs the figure scripts read |
+| `figures/inputs/` | the two frozen inputs the figure scripts read (editable PowerPoint decks are built on demand, not shipped) |
 | `docs/` | claim map, figure map, reproducibility guide, model scope, data availability, layout |
 | `scripts/` | smoke test, verification utilities, deck builder, manifest tools |
 | `MANIFEST.sha256` | inventory of every distributed file |
@@ -106,7 +106,6 @@ python figure_scripts/supplementary/figure_S3_coverage_by_case_set.py
 python figure_scripts/supplementary/figure_S4_consistency_designs.py
 python figure_scripts/supplementary/figure_S5_paired_pass_workflow.py
 python figure_scripts/supplementary/figure_S6_stm_diagnostic.py
-python figure_scripts/supplementary/figure_S8_coupled_twins.py  # repository-only prospective diagram
 # S7 is composed by build_figures_04_to_08.py from figure_S7_calibration_panels.py
 
 # Editable PowerPoint (needs: pip install -e .[pptx])
